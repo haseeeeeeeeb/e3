@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>snk – Profile</title>
+  <link rel="stylesheet" href="snake.css" />
+</head>
+<body>
+  <main class="game-page">
+
+    <!-- ===== NavBar ===== -->
+    <nav class="nav-bar">
+      <span class="nav-brand">SNAKE</span>
+      <div class="nav-links-group">
+        <a href="lobby.html">Lobby</a>
+        <a href="leaderboard.html">Leaderboard</a>
+        <a href="profile.html">Profile</a>
+      </div>
+      <div class="nav-right">
+        <button class="nav-logout">Logout</button>
+      </div>
+    </nav>
+
+    <header class="game-header">
+      <h1 class="game-title">SNAKE</h1>
+      <p class="game-subtitle">Profile</p>
+    </header>
+
+    <form class="join-form">
+
+      <!-- Read-only stats -->
+      <div class="profile-stat">
+        <span class="profile-label">Username</span>
+        <span class="profile-value">playerone</span>
+      </div>
+      <div class="profile-stat">
+        <span class="profile-label">High Score</span>
+        <span class="profile-value player-score">42 pts</span>
+      </div>
+
+      <!-- Success / error messages -->
+      <!-- <p class="form-success">Profile updated!</p> -->
+      <!-- <p class="form-error">Passwords do not match</p> -->
+
+      <p class="profile-section-label">Display Name</p>
+      <input class="join-input" type="text" placeholder="Display name" value="PlayerOne" maxlength="30" />
+
+      <p class="profile-section-label">Change Password</p>
+      <input class="join-input" type="password" placeholder="New password (leave blank to keep current)" />
+      <input class="join-input" type="password" placeholder="Confirm new password" />
+
+      <button class="join-button" type="submit">Save Changes</button>
+
+    </form>
+
+  </main>
+</body>
+</html>

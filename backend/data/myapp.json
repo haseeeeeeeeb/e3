@@ -1,0 +1,28 @@
+{
+  "users": [
+    {
+      "username": "alice",
+      "password": "secret1",
+      "dob": "2000-01-01T00:00:00.000Z",
+      "coins": 100,
+      "total_played": 0,
+      "_id": "91cda527647d1457b6b47a94"
+    },
+    {
+      "username": "haseeb",
+      "password": "abc123",
+      "displayName": "haseeb",
+      "coins": 0,
+      "total_played": 0,
+      "_id": "6c5b7b84ac672f2d1519d0e1"
+    },
+    {
+      "username": "haseeb123",
+      "password": "123456",
+      "displayName": "haseeeeeb",
+      "coins": 0,
+      "total_played": 0,
+      "_id": "27dac31d0f650305d730e6a6"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "users": [
+    {
+      "username": "haseeb",
+      "password": "abc123",
+      "displayName": "haseeb",
+      "coins": 0,
+      "total_played": 0,
+      "_id": "730eaaa388a23428c4cf929b"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>snk – Leaderboard</title>
+  <link rel="stylesheet" href="snake.css" />
+</head>
+<body>
+  <main class="game-page">
+
+    <!-- ===== NavBar ===== -->
+    <nav class="nav-bar">
+      <span class="nav-brand">SNAKE</span>
+      <div class="nav-links-group">
+        <a href="lobby.html">Lobby</a>
+        <a href="leaderboard.html">Leaderboard</a>
+        <a href="profile.html">Profile</a>
+      </div>
+      <div class="nav-right">
+        <button class="nav-logout">Logout</button>
+      </div>
+    </nav>
+
+    <header class="game-header">
+      <h1 class="game-title">SNAKE</h1>
+      <p class="game-subtitle">Leaderboard</p>
+    </header>
+
+    <div class="leaderboard-panel">
+      <table class="leaderboard-table">
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Player</th>
+            <th>High Score</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="lb-gold">
+            <td class="lb-rank">1</td>
+            <td>GoldPlayer</td>
+            <td class="player-score">120</td>
+          </tr>
+          <tr class="lb-silver">
+            <td class="lb-rank">2</td>
+            <td>SilverPlayer</td>
+            <td class="player-score">95</td>
+          </tr>
+          <tr class="lb-bronze">
+            <td class="lb-rank">3</td>
+            <td>BronzePlayer</td>
+            <td class="player-score">78</td>
+          </tr>
+          <tr>
+            <td class="lb-rank">4</td>
+            <td>PlayerFour</td>
+            <td class="player-score">42</td>
+          </tr>
+          <tr>
+            <td class="lb-rank">5</td>
+            <td>PlayerFive</td>
+            <td class="player-score">31</td>
+          </tr>
+
+          <!-- Empty state (shown when no scores exist) -->
+          <!-- <tr><td colspan="3" class="lb-empty">No scores yet — play a game!</td></tr> -->
+        </tbody>
+      </table>
+    </div>
+
+  </main>
+</body>
+</html>
